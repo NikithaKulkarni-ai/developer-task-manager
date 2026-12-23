@@ -19,6 +19,13 @@ def complete_task(task_id):
             return True
     return False
 
+def delete_task(task_id):
+    for task in tasks:
+        if task["id"] == task_id:
+            tasks.remove(task)
+            return True
+    return False
+
 if __name__ == "__main__":
     add_task("Learn GitHub")
     add_task("Understand Git commands")
